@@ -608,25 +608,11 @@ main li {
 	border: 2px solid transparent;
 	border-radius: 8px;
 	background:
-		linear-gradient(var(--li-bg) 0 0) padding-box,
+		linear-gradient(var(--li-bg) 0 0),
 		linear-gradient(90deg, var(--blue), var(--cyan), var(--purple), var(--blue)) border-box;
-	background-size: 100% 100%, 200% 100%;
-	animation: shining 1s linear infinite;
 	transition: box-shadow 0.3s ease;
 }
 
 main li:hover {
 	box-shadow: 0 0 12px var(--border);
-}
-
-@keyframes shining {
-	to {
-		background-position: 0 0, 200% 0;
-	}
-}
-
-@media (prefers-reduced-motion: reduce) {
-	main li { animation: none; }
-	html { scroll-behavior: auto; }
-	* { transition-duration: 0.01ms !important; }
 }
