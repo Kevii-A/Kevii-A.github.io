@@ -601,18 +601,3 @@ main {
 		overflow-wrap: anywhere;
 	}
 }
-/*	ANIMATION	(Card-containers to be animated, and suchs.)*/
-
-main li {
-	--li-bg: var(--bg-dark);
-	border: 2px solid transparent;
-	border-radius: 8px;
-	background:
-		linear-gradient(var(--li-bg) 0 0),
-		linear-gradient(90deg, var(--blue), var(--cyan), var(--purple), var(--blue)) border-box;
-	transition: box-shadow 0.3s ease;
-}
-
-main li:hover {
-	box-shadow: 0 0 12px var(--border);
-}
